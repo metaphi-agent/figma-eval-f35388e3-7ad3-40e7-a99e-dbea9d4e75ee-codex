@@ -1,0 +1,26 @@
+{
+  "figma_file_key": "r54864bDHrDKaUj2blYAYG",
+  "frames": {
+    "landing": {
+      "01-agency": {
+        "colors": {
+          "ink": "#161C2D",
+          "surface": "#FFFFFF",
+          "bgMuted": "#F4F7FA",
+          "brandPurple": "#473BF0",
+          "accentRed": "#F54B4B"
+        },
+        "typography": {
+          "brand": "Rubik",
+          "display": "Gilroy",
+          "fallbackSans": "Inter"
+        },
+        "radii": {
+          "button": 8,
+          "featureIcon": 15
+        }
+      }
+    }
+  }
+}
+

@@ -1,0 +1,67 @@
+{
+  "figma_file_key": "r54864bDHrDKaUj2blYAYG",
+  "total_frames": 10,
+  "frames": [
+    {
+      "name": "01-Agency",
+      "node_id": "0:2555",
+      "gt_image": "landing/01-agency.png",
+      "target_route": "/landing/01-agency"
+    },
+    {
+      "name": "02-SaaS Subscription",
+      "node_id": "0:2385",
+      "gt_image": "landing/02-saas-subscription.png",
+      "target_route": "/landing/02-saas-subscription"
+    },
+    {
+      "name": "03-Coworking",
+      "node_id": "0:2226",
+      "gt_image": "landing/03-coworking.png",
+      "target_route": "/landing/03-coworking"
+    },
+    {
+      "name": "04-Job Site",
+      "node_id": "0:1950",
+      "gt_image": "landing/04-job-site.png",
+      "target_route": "/landing/04-job-site"
+    },
+    {
+      "name": "05-Web Application",
+      "node_id": "0:1371",
+      "gt_image": "landing/05-web-application.png",
+      "target_route": "/landing/05-web-application"
+    },
+    {
+      "name": "06-ECommerce",
+      "node_id": "0:1102",
+      "gt_image": "landing/06-ecommerce.png",
+      "target_route": "/landing/06-ecommerce"
+    },
+    {
+      "name": "07-Mobile App",
+      "node_id": "0:421",
+      "gt_image": "landing/07-mobile-app.png",
+      "target_route": "/landing/07-mobile-app"
+    },
+    {
+      "name": "08-Consultation",
+      "node_id": "0:290",
+      "gt_image": "landing/08-consultation.png",
+      "target_route": "/landing/08-consultation"
+    },
+    {
+      "name": "09-Product",
+      "node_id": "0:181",
+      "gt_image": "landing/09-product.png",
+      "target_route": "/landing/09-product"
+    },
+    {
+      "name": "10-B2B",
+      "node_id": "0:2",
+      "gt_image": "landing/10-b2b.png",
+      "target_route": "/landing/10-b2b"
+    }
+  ]
+}
+

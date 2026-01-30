@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* Design tokens will be extracted from Figma */
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-brand: 'Rubik', var(--font-sans);
+  --font-display: 'Gilroy', var(--font-sans);
+
+  --color-ink: #161c2d;
+  --color-primary: #473bf0;
+  --color-success: #68d585;
+  --color-accent-red: #f54b4b;
+
+  --color-bg: #f4f7fa;
+  --color-card: #ffffff;
+  --color-muted: rgba(22, 28, 45, 0.7);
+  --color-border: rgba(22, 28, 45, 0.12);
+
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --shadow-soft: 0 10px 30px rgba(2, 6, 23, 0.08);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  background: var(--color-bg);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}

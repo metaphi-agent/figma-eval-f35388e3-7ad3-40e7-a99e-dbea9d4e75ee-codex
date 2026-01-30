@@ -1,0 +1,11 @@
+node_modules/
+dist/.DS_Store
+.DS_Store
+
+# Codex harness logs
+transcript.jsonl
+
+# Figma export scratch
+ground_truth/tmp/
+figma-to-code/overview/
+
